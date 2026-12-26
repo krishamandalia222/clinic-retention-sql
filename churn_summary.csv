@@ -1,0 +1,3 @@
+status,patients,pct_share,avg_visits
+Active (<=90d),316,79.0,2.3
+Churned (>90d),84,21.0,1.51
